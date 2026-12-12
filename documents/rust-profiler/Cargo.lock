@@ -480,6 +480,7 @@ dependencies = [
  "nix 0.29.0",
  "tracing",
  "tracing-subscriber",
+ "vmlinux",
 ]
 
 [[package]]
@@ -793,6 +794,11 @@ name = "valuable"
 version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ba73ea9cf16a25df0c8caa16c51acb937d5712a8429db78a3ee29d5dcacd3a65"
+
+[[package]]
+name = "vmlinux"
+version = "0.0.0"
+source = "git+https://github.com/libbpf/vmlinux.h.git?rev=c32912840154a82205530cd6d498b346ac73a6d1#c32912840154a82205530cd6d498b346ac73a6d1"
 
 [[package]]
 name = "vsprintf"

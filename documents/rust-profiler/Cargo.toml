@@ -17,3 +17,4 @@ tracing-subscriber = {version = "0.3", features = ["ansi", "env-filter", "fmt"]}
 
 [build-dependencies]
 libbpf-cargo = "0.24"
+vmlinux = { git = "https://github.com/libbpf/vmlinux.h.git", rev = "c32912840154a82205530cd6d498b346ac73a6d1" }
